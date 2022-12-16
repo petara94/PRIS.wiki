@@ -67,3 +67,9 @@
 
 Диаграмма последовательности для выдачи информации по сессиям.
 ![image](https://user-images.githubusercontent.com/31239733/206921849-59d3ac7e-ada5-417b-b4ce-fbb8e10ede28.png)
+
+# 4. Описание структуры объекта в формате ERD (Class)
+Описываемый объект: База данных модуля поиска маршрута
+
+![image](https://user-images.githubusercontent.com/31239733/208191941-e509e00c-5a78-4a65-b14a-0cf2b396ddc9.png)
+
