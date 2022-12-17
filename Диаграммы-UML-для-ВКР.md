@@ -69,10 +69,9 @@
 
 ![image](https://user-images.githubusercontent.com/31239733/206921849-59d3ac7e-ada5-417b-b4ce-fbb8e10ede28.png)
 
-# 4. Диаграмма классов (Class Diagram/ERD)
-Описываемый объект: База данных сессий
-
-![image](https://user-images.githubusercontent.com/31239733/208191941-e509e00c-5a78-4a65-b14a-0cf2b396ddc9.png)
+# 4. Описание структуры объекта в формате ERD (Class)
+* Описываемый объект: База данных сессий
+* Диаграмма UML Class:
 
 ![image](https://user-images.githubusercontent.com/31239733/208253672-9fc672a8-ec87-441e-8965-e29619d4760e.png)
 
