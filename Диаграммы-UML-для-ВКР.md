@@ -73,9 +73,7 @@
 * Описываемый объект: База данных сессий
 * Диаграмма UML Class:
 
-<img width="800" alt="image" src="https://user-images.githubusercontent.com/31239733/208265548-36a71d2d-b9e8-4940-b631-699a139706d0.png">
-
-
+![image](https://user-images.githubusercontent.com/31239733/208266109-65f52d9c-28be-4354-8521-047e32637271.png)
 
 # 5. Расчет
 
